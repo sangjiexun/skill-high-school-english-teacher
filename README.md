@@ -70,7 +70,7 @@ skill-high-school-english-teacher/
 
 ### 安装技能
 
-将整个 `skill-high-school-english-teacher/` 文件夹复制到你的 COW 工作空间：
+将整个 `skill-high-school-english-teacher/` 文件夹复制到你的 AI Agent 工作空间：
 
 ```bash
 # 克隆仓库
@@ -110,4 +110,4 @@ MIT License
 
 ---
 
-**适用版本**: COW Agent Skills System
+**适用版本**: OpenClaw / Hermes Agent 通用
